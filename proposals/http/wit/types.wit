@@ -470,4 +470,14 @@ interface types {
     /// acquired from it previously will remain valid.
     consume-body: static func(this: response, res: future<result<_, error-code>>) -> tuple<stream<u8>, future<result<option<trailers>, error-code>>>;
   }
+
+  /// The action to take after inspecting the incoming request.
+  @unstable(feature = http-filter)
+  variant filter-action {
+    /// Forward the (possibly modified) request to origin.
+    forward(request),
+
+    /// Short-circuit with a response (skip origin).
+    respond(response),
+  }
 }
