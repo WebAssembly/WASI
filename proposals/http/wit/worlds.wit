@@ -78,6 +78,54 @@ world middleware {
   import handler;
 }
 
+/// Memory-efficient middleware intended for resource-constrained environments.
+///
+/// Separating the request and response phases can let hosts reclaim a filter's
+/// memory while the next stage processes a request, allowing more concurrent
+/// requests within the same memory budget.
+@unstable(feature = http-filter)
+world filter {
+  /// HTTP services have access to time and randomness.
+  include wasi:clocks/imports@0.3.2;
+  include wasi:random/imports@0.3.2;
+
+  /// Services have standard output and error streams which are expected to
+  /// terminate in a developer-facing console provided by the host.
+  import wasi:cli/stdout@0.3.2;
+  import wasi:cli/stderr@0.3.2;
+  import wasi:cli/stdin@0.3.2;
+
+  /// This is the default `client` to use when user code simply wants to make an
+  /// HTTP request (e.g., via `fetch()`).
+  import client;
+
+  export filter-handler;
+}
+
+/// Filtering handler interface for HTTP middleware.
+///
+/// Components export this to process requests and responses in a linear
+/// (non-blocking, two-phase) fashion.
+///
+/// For a given HTTP request, hosts may invoke `handle-request` and
+/// `handle-response` on different component instances. Filters must not rely
+/// on instance-local state being preserved between the two phases.
+@unstable(feature = http-filter)
+interface filter-handler {
+  @unstable(feature = http-filter)
+  use types.{request, response, error-code, filter-action};
+
+  /// Called during the request phase. Receives the client request and
+  /// decides whether to proceed to origin or respond immediately.
+  @unstable(feature = http-filter)
+  handle-request: async func(req: request) -> result<filter-action, error-code>;
+
+  /// Called during the response phase. Receives the origin response and
+  /// returns a (possibly modified) response to send to the client.
+  @unstable(feature = http-filter)
+  handle-response: async func(resp: response) -> result<response, error-code>;
+}
+
 /// This interface defines a handler of HTTP Requests.
 ///
 /// In a `wasi:http/service` this interface is exported to respond to an

@@ -35,6 +35,7 @@ You can learn more about contributing new proposals (and other ways to contribut
 | Proposal                                           | Champion                                                              | Versions |
 | -------------------------------------------------- | --------------------------------------------------------------------- | -------- |
 | [Clocks: Timezone][wasi-clocks]                    | Dan Gohman, Colin Murphy                                              |          |
+| [HTTP: Filter][wasi-http]                          | Pat Hickey, Lann Martin, John VanEnk                                  |          |
 | [HTTP: Informational Outbound Response][wasi-http] | Pat Hickey, Lann Martin, John VanEnk                                  |          |
 | [I2C][wasi-i2c]                                    | Friedrich Vandenberghe, Merlijn Sebrechts, Maximilian Seidler         |          |
 | [Key-value Store][wasi-kv-store]                   | Jiaxiao Zhou, Dan Chiarlone                                           |          |
