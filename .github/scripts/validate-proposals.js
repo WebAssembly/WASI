@@ -14,6 +14,7 @@ const GATE_FEATURES = {
   '🔀': 'cm-async',
   '🗺️': 'cm-map',
   '🏷️': 'cm-implements',
+  '🧵': 'cm-threading',
 };
 
 // Emoji gates carry a variation selector (U+FE0F) inconsistently across

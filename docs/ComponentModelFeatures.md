@@ -27,6 +27,7 @@ released [specification overview](../specifications).
 | 0.3.0 | 🔀 | `async` lift/lower, `future` and `stream` | WASI 0.3 vote (predates this process) |
 | 0.3.1 | 🗺️ | The `map<K, V>` type | [2026-08-06](https://github.com/WebAssembly/meetings/blob/main/wasi/2026/WASI-08-06.md) ([#943](https://github.com/WebAssembly/WASI/issues/943)) |
 | 0.3.1 | 🏷️ | `implements` and `external-id` annotations on plain-named interface imports and exports | [2026-08-06](https://github.com/WebAssembly/meetings/blob/main/wasi/2026/WASI-08-06.md) ([#942](https://github.com/WebAssembly/WASI/issues/942)) |
+| 0.3.3 | 🧵 | Cooperative threading built-ins (not 🧵②) | [2026-12-03](https://github.com/WebAssembly/meetings/blob/main/wasi/2026/WASI-12-03.md) ([#971](https://github.com/WebAssembly/WASI/issues/971)) |
 
 Features which have not been adopted are listed under [gated features] in the
 Component Model Explainer. WASI proposals may experiment with them in
