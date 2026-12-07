@@ -97,6 +97,10 @@ world filter {
 
   /// This is the default `client` to use when user code simply wants to make an
   /// HTTP request (e.g., via `fetch()`).
+  ///
+  /// This import is currently required. Hosts that do not support outgoing HTTP
+  /// requests may deny all `client.send` calls by returning
+  /// `error-code.HTTP-request-denied`.
   import client;
 
   export filter-handler;
