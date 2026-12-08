@@ -99,12 +99,12 @@ Some APIs may require backwards-incompatible changes over time. In these cases, 
 [ephemeral/snapshot/old process]: https://github.com/WebAssembly/WASI/blob/master/phases/README.md
 
 [wasi-blob-store]: https://github.com/WebAssembly/wasi-blob-store
-[wasi-clocks]: https://github.com/WebAssembly/wasi-clocks
+[wasi-clocks]: https://github.com/WebAssembly/WASI/tree/main/proposals/clocks
 [wasi-crypto]: https://github.com/WebAssembly/wasi-crypto
 [wasi-gpio]: https://github.com/WebAssembly/wasi-gpio
 [wasi-distributed-lock-service]: https://github.com/WebAssembly/wasi-distributed-lock-service
-[wasi-filesystem]: https://github.com/WebAssembly/wasi-filesystem
-[wasi-http]: https://github.com/WebAssembly/wasi-http
+[wasi-filesystem]: https://github.com/WebAssembly/WASI/tree/main/proposals/filesystem
+[wasi-http]: https://github.com/WebAssembly/WASI/tree/main/proposals/http
 [wasi-i2c]: https://github.com/WebAssembly/wasi-i2c
 [wasi-kv-store]: https://github.com/WebAssembly/wasi-kv-store
 [wasi-logging]: https://github.com/WebAssembly/wasi-logging
@@ -114,9 +114,9 @@ Some APIs may require backwards-incompatible changes over time. In these cases, 
 [wasi-otel]: https://github.com/calebschoepp/wasi-otel
 [wasi-parallel]: https://github.com/WebAssembly/wasi-parallel
 [wasi-pattern-match]: https://github.com/WebAssembly/wasi-pattern-match
-[wasi-random]: https://github.com/WebAssembly/wasi-random
+[wasi-random]: https://github.com/WebAssembly/WASI/tree/main/proposals/random
 [wasi-runtime-config]: https://github.com/WebAssembly/wasi-runtime-config
-[wasi-sockets]: https://github.com/WebAssembly/wasi-sockets
+[wasi-sockets]: https://github.com/WebAssembly/WASI/tree/main/proposals/sockets
 [wasi-spi]: https://github.com/WebAssembly/wasi-spi
 [wasi-sql]: https://github.com/WebAssembly/wasi-sql
 [wasi-sql-embed]: https://github.com/WebAssembly/wasi-sql-embed
@@ -125,4 +125,4 @@ Some APIs may require backwards-incompatible changes over time. In these cases, 
 [wasi-url]: https://github.com/WebAssembly/wasi-url
 [wasi-usb]: https://github.com/WebAssembly/wasi-usb
 [wasi-webgpu]: https://github.com/WebAssembly/wasi-webgpu
-[wasi-cli]: https://github.com/WebAssembly/wasi-cli
+[wasi-cli]: https://github.com/WebAssembly/WASI/tree/main/proposals/cli
